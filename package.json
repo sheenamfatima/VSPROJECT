@@ -1,0 +1,32 @@
+{
+  "name": "octpwts2025",
+  "version": "1.0.0",
+  "description": "This is a Playwright typescript project",
+  "main": "index.js",
+  "scripts": {
+    "test:prod": "set ENV=prod&& npx playwright test",
+    "test:smokeTest": "npx playwright test -g @smoke",
+    "test:regression": "npx playwright test -g @regression",
+    "test:smokeAndRegression": "npx playwright test --grep (?=.*@smoke)(?=.*@regression)"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Praveenroy05/OctTSPW2025.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Praveenroy05/OctTSPW2025/issues"
+  },
+  "homepage": "https://github.com/Praveenroy05/OctTSPW2025#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.3",
+    "dotenv": "^17.2.3",
+    "xlsx": "^0.18.5"
+  }
+}
